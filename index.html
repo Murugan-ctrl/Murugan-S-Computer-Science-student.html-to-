@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Murugan S, Computer Science student</title>
+<meta name="claude:search" content="Personal portfolio of Murugan S, a first-year Computer Science student. Visitors can open a STAR case study, view skills and timeline, switch light or dark theme and get in touch. Clean blue and white editorial layout.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#081a33;--mut:#46566f;--line:#cbd8ea;--acc:#0b4fc4;--on:#fff;--soft:#edf4fe;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#07111f;--fg:#eef5ff;--mut:#a9bad3;--line:#24374f;--acc:#7db1ff;--on:#07111f;--soft:#0f1f36;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#07111f;--fg:#eef5ff;--mut:#a9bad3;--line:#24374f;--acc:#7db1ff;--on:#07111f;--soft:#0f1f36;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Figtree,system-ui,sans-serif}
+.w{max-width:960px;margin:auto;padding:0 20px}h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(3rem,13vw,6.5rem);letter-spacing:-.03em}h2{font-size:2rem}a{color:var(--acc)}
+nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:flex-end;padding-top:14px}nav a{text-decoration:none;color:var(--fg)}
+button,.btn{font:600 1rem Figtree,system-ui,sans-serif;border:1.5px solid var(--acc);border-radius:6px;padding:10px 18px;background:none;color:var(--acc);cursor:pointer;text-decoration:none;display:inline-block}
+.pri,button[aria-pressed=true]{background:var(--acc);color:var(--on)}button:hover,.btn:hover{box-shadow:0 0 0 3px var(--line)}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px}header{padding:48px 0 64px}.hero{display:flex;flex-wrap:wrap-reverse;gap:32px;align-items:center;justify-content:space-between}.hero>div{flex:1 1 420px}
+.photo{width:200px;height:200px;border-radius:50%;border:6px solid var(--soft)}.badge{display:inline-block;background:var(--soft);border-radius:99px;padding:4px 14px;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:40px;border-top:3px solid var(--fg);padding-top:16px}.facts b{display:block;font-size:1.25rem}
+section{padding:48px 0;border-top:1px solid var(--line);scroll-margin-top:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:20px}
+.card{border:1px solid var(--line);border-radius:10px;padding:20px}.card.ph{border-style:dashed;color:var(--mut)}[hidden]{display:none!important}
+dl{display:grid;grid-template-columns:150px 1fr;gap:12px 20px;margin:0}dt{font-weight:600}dd{margin:0}@media(max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+dialog{margin:0 0 0 auto;height:100%;max-height:100%;width:min(520px,100%);border:0;border-left:1px solid var(--line);background:var(--bg);color:var(--fg);padding:max(24px,env(safe-area-inset-top)) 24px}dialog::backdrop{background:#0008}
+label{display:block;font-weight:600;margin-top:14px}input,textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}.err{color:var(--acc);font-size:.9rem;min-height:1.2em}
+</style></head><body><div class="w">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a><button id="theme">Dark theme</button></nav>
+<header><div class="hero"><div><h1>Murugan S</h1>
+<p>First-year Computer Science and Engineering student learning to build useful software and technology.<br><span style="color:var(--mut)">Dharmapuri, Tamil Nadu, India. Studying in Coimbatore.</span></p>
+<div class="row"><a class="btn pri" href="#projects">View Projects</a><a class="btn" href="#contact">Contact me</a></div></div>
+</div>
+<div class="facts"><div><b>B.Tech CSE, 2026–2030</b>KPR Institute of Engineering and Technology</div><div><b>C, Python, HTML, CSS</b>Plus basic Git and GitHub</div><div><b>Water Level Indicator, Rain Guard</b>Team projects</div></div></header>
+<section id="projects"><h2>Featured projects</h2>
+<div class="grid"><article class="card" data-t="Hardware/IoT"><h3>Water Level Indicator</h3><p>Indicates the water level in a tank and helps prevent overflow. Built as a team.</p><p><b>Hardware/IoT</b></p><button id="open">Read case study</button></article><article class="card"><h3>Smart Waste Management System</h3><p>A student design-thinking project report proposing clearly labelled wet and dry waste bins, with a simple way to report full or damaged bins.</p><p><b>Design thinking</b></p><a class="btn" href="https://github.com/Murugan-ctrl/Smart-Waste-Management-System-" target="_blank" rel="noopener">View report on GitHub</a></article><article class="card"><h3>Rain Guard</h3><p>A smart rainwater monitoring and alert system, built as a team project.</p><a class="btn" href="https://github.com/pjagan921-design/RainGuard" target="_blank" rel="noopener">View on GitHub</a></article>
+</div></section>
+<dialog id="case" aria-labelledby="ct"><button id="close">Close</button><h2 id="ct" style="margin-top:20px">Water Level Indicator</h2>
+<dl><dt>Situation</dt><dd>A water tank can overflow when its level is not visible.</dd><dt>Task</dt><dd>Indicate the water level and help prevent overflow.</dd><dt>Action</dt><dd>Developed the indicator as part of a team.</dd><dt>Result</dt><dd>Gained practical experience in project development and teamwork.</dd></dl></dialog>
+<section id="skills"><h2>Skills and tooling</h2><dl><dt>Languages</dt><dd>C, Python, HTML, CSS</dd><dt>Developer tools</dt><dd>Git and GitHub (basic), Canva (basic)</dd><dt>Foundations</dt><dd>Basic problem solving, basic computer skills</dd><dt>Hardware</dt><dd>Water level indicator project</dd><dt>Working style</dt><dd>Communication, teamwork, time management, quick learning, problem solving</dd></dl></section>
+<section id="journey"><h2>Experience and milestones</h2><dl><dt>2026–2030</dt><dd>B.Tech CSE, KPR Institute of Engineering and Technology, Coimbatore</dd><dt>Team project</dt><dd>Water Level Indicator</dd><dt>Team project</dt><dd>Rain Guard</dd></dl></section>
+<section id="about"><h2>About</h2><p>I am a sincere and hardworking first-year student, interested in programming, project development and continuous learning. My goal is to keep improving my technical knowledge and develop useful software and technology.</p><p>I speak Tamil and English. Away from study I play volleyball, watch movies and solve quizzes.</p></section>
+<section id="contact"><h2>Contact</h2><div class="row"><button class="pri" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/murugan-s-54b98b438" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Murugan-ctrl" target="_blank" rel="noopener">GitHub</a></div>
+<p><span id="mail">26cs231@kpriet.ac.in</span> <span id="said" role="status"></span></p>
+</section>
+</div><script>
+const $=s=>document.querySelector(s),R=document.documentElement,T=$('#theme');
+const dark=()=>R.dataset.theme?R.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,label=()=>T.textContent=dark()?'Light theme':'Dark theme';
+try{const s=localStorage.getItem('t');if(s)R.dataset.theme=s}catch(e){}label();
+T.onclick=()=>{R.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('t',R.dataset.theme)}catch(e){}label()};
+$('#open').onclick=()=>$('#case').showModal();$('#close').onclick=()=>$('#case').close();
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText($('#mail').textContent);$('#said').textContent='Copied'}catch(e){getSelection().selectAllChildren($('#mail'));$('#said').textContent='Selected, now copy it'}};
+</script></body></html>
